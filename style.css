@@ -1,0 +1,70 @@
+* {
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-image: url("https://media.istockphoto.com/id/1171080937/vector/textured-effect-wall-grunge-light-yellow-off-white-background-stock-vector-illustration.jpg?s=612x612&w=0&k=20&c=r1jDtWl5YVJKh-f80lIXT8-1mshrYzhn3j-xD9qFh4g=");
+  background-size: 100%;
+  color: #fff;
+  text-align: center;
+}
+
+header {
+  background: #774e32;
+  margin-bottom: 20px;
+  padding: 25px;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+  text-shadow: 2px 2px 5px rgba(0,0,0,0.3);
+}
+
+
+.gall {
+  text-align: center;
+  padding: 20px;
+  padding-bottom: 0px;
+}
+
+
+.gall img {
+  width: 100%;
+  max-width: 100%;
+  margin-bottom: 15px;
+  display: inline-block;
+  box-shadow: 20px 20px 20px rgba(0,0,0,0.2);
+  border-radius: 8px;
+}
+.gall img:hover {
+    transform: translateY(-8px) scale(1.03);
+    box-shadow: 0 12px 32px rgba(30,60,114,0.22), 0 3px 12px rgba(233,100,67,0.18);
+}
+
+
+
+@media (min-width: 600px) {
+  .gall img {
+    width: 50%;
+    margin: 1.5%;
+  }
+}
+  
+
+
+@media (min-width: 900px) {
+  .gall img {
+    width: 30%;
+    margin: 1.5%;
+  }
+}
+
+
+footer {
+  margin-top: 40px;
+  font-size: 16px;
+  color: #774e32;
+}
